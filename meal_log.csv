@@ -1,0 +1,49 @@
+date,meal,food,servings
+2026-12-01,breakfast,oats,1
+2026-12-01,breakfast,banana,1
+2026-12-01,breakfast,milk,1
+2026-12-01,lunch,injera,2
+2026-12-01,lunch,shiro wot,1
+2026-12-01,lunch,lentils (misir wot),0.5
+2026-12-01,snack,yogurt,1
+2026-12-01,dinner,chicken breast,1
+2026-12-01,dinner,rice,1.5
+2026-12-01,dinner,olive oil,1
+2026-12-02,breakfast,egg,2
+2026-12-02,breakfast,bread,0.5
+2026-12-02,breakfast,avocado,1
+2026-12-02,lunch,pasta,1.5
+2026-12-02,lunch,tuna,1
+2026-12-02,snack,peanut butter,2
+2026-12-02,dinner,injera,1.5
+2026-12-02,dinner,meat,1
+2026-12-02,dinner,potato,1
+2026-12-03,breakfast,injera,1
+2026-12-03,breakfast,egg,2
+2026-12-03,breakfast,olive oil,0.5
+2026-12-03,lunch,rice,1.5
+2026-12-03,lunch,chicken breast,1
+2026-12-03,lunch,avocado,1
+2026-12-03,snack,banana,1
+2026-12-03,snack,yogurt,1
+2026-12-04,breakfast,oats,1.5
+2026-12-04,breakfast,peanut butter,1
+2026-12-04,breakfast,milk,1
+2026-12-04,lunch,injera,2
+2026-12-04,lunch,meat,1
+2026-12-04,snack,bread,0.25
+2026-12-04,snack,avocado,1
+2026-12-04,dinner,pasta,1.5
+2026-12-04,dinner,tuna,1
+2026-12-04,dinner,olive oil,1
+2026-12-05,breakfast,bread,0.5
+2026-12-05,breakfast,peanut butter,1.5
+2026-12-05,breakfast,banana,1
+2026-12-05,lunch,injera,2
+2026-12-05,lunch,shiro wot,1.5
+2026-12-05,snack,yogurt,1
+2026-12-05,dinner,chicken breast,1
+2026-12-05,dinner,potato,1.5
+2026-12-05,dinner,olive oil,1
+2026-12-04,dinner,rice,1.5
+2026-12-04,snack,banana,1
