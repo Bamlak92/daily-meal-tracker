@@ -1,9 +1,11 @@
 # Daily Meal Tracker
+
+A command-line meal tracker that calculates daily calories and summarizes the week using Python, pandas, and NumPy.
+
 ## Project files
 
 - `foods.csv`: the reference list of foods and their calories.
 - `meal_log.csv`: the dated record of foods and servings.
-A command-line meal tracker that calculates daily calories and summarizes the week using Python, pandas, and NumPy.
 ## Requirements
 
 - Python
